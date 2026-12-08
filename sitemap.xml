@@ -2,15 +2,21 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://bminternational.com.pk/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://bminternational.com.pk/blogs/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bminternational.com.pk/blogs/how-to-build-a-10-000-month-autonomous-micro-saas-in-2026-using-locally-hosted-small-language-models-on-edge-ai-laptops-2026/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://bminternational.com.pk/blogs/how-the-new-ai-integrated-smartphones-with-on-device-llms-are-redefining-mobile-productivity-in-2026-2026/</loc>
